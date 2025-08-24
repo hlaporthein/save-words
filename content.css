@@ -1,0 +1,83 @@
+#save-words-icon {
+  position: fixed;
+  background: #4285f4;
+  color: white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+  z-index: 10000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  transition: all 0.2s ease;
+  user-select: none;
+  pointer-events: auto;
+  border: 2px solid white;
+}
+
+#save-words-icon:hover {
+  transform: scale(1.1);
+  background: #3367d6;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+#word-popup {
+  position: fixed;
+  width: 640px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  z-index: 10001;
+  font-family: Arial, sans-serif;
+  user-select: none;
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#word-popup h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+}
+
+#word-popup button {
+  background: #4285f4;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#word-popup button:hover {
+  background: #3367d6;
+}
+
+#close-popup {
+  background: none !important;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #666;
+  padding: 0 !important;
+}
+
+#close-popup:hover {
+  color: #333;
+}
+
+#save-word-btn {
+  font-weight: bold;
+  padding: 8px 16px !important;
+  font-size: 14px !important;
+  border-radius: 4px !important;
+}
+
+#save-word-btn:hover {
+  background: #3367d6 !important;
+}

@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Save Words",
+  "version": "1.0",
+  "description": "Save selected words and get definitions with example sentences",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://api.dictionaryapi.dev/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; media-src 'self' https://api.dictionaryapi.dev"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Save Words"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "16x16.png",
+    "24": "24x24.png",
+    "48": "64x64.png",
+    "128": "128x128.png"
+  }
+}
